@@ -1,0 +1,57 @@
+{
+  "providers": [
+    {
+      "name": "‫يوسف محمد فتحي‬‎",
+      "phone": "012347567487",
+      "service": "سباكه",
+      "area": "بنها",
+      "notes": "",
+      "id": "6784ff7c-9f50-4db3-bf37-2d4420380f8b",
+      "createdAt": "2026-11-28T17:32:42.127Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": "36d1584c-3754-4ad9-9382-94f9073bd75e",
+      "name": "يوسف",
+      "phone": "01044997806",
+      "address": "بنها",
+      "createdAt": "2026-11-28T17:33:39.719Z"
+    }
+  ],
+  "requests": [
+    {
+      "customer": "يوسف",
+      "phone": "01044997806",
+      "service": "سباكة",
+      "address": "بنها",
+      "provider": "",
+      "price": 0,
+      "commission": 0,
+      "status": "New",
+      "details": "",
+      "id": "0c4f4aa4-ab51-41f5-ac75-a42253b823bb",
+      "createdAt": "2026-11-28T17:33:39.719Z"
+    }
+  ],
+  "settings": {
+    "company": "MESH LA2Y PRO",
+    "whatsapp": "201022179481",
+    "adminPassword": "Mesh@2026",
+    "commissionRate": 10
+  },
+  "audit": [
+    {
+      "date": "2026-11-28T17:33:39.719Z",
+      "action": "إضافة requests"
+    },
+    {
+      "date": "2026-11-28T17:32:42.127Z",
+      "action": "إضافة providers"
+    },
+    {
+      "date": "2026-11-28T17:32:21.970Z",
+      "action": "تعديل الإعدادات"
+    }
+  ]
+}

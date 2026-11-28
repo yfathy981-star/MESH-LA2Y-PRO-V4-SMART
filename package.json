@@ -1,0 +1,1 @@
+{"name":"mesh-l2ay-pro-v3","version":"3.0.0","description":"مش لاقي - service marketplace admin","main":"server.js","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
